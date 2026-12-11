@@ -51,7 +51,7 @@ mostram como cada passo ficou.
   de empacotamento. Commits `4c71dd091` e `241af53a0`.
 - Trocar no texto da interface o nome do produto por `{app}` nos catálogos de tradução e preencher com
   `APP_NAME`. Mensagens do motor ficam neutras.
-- Ícone original: os logos ArtCraft não são abertos (`docs/brand/LICENSE-brand.txt`). No Fuse Open Photo
+- Ícone original: os logos ArtCraft não são abertos e a licença de marca do PhotoCraft manda tirá-los de versões modificadas; a pasta `docs/brand/` foi removida deste fork. No Fuse Open Photo
   o ícone é fundo âmbar, montanhas quase pretas e sol branco.
 - Remover links para o fornecedor e desligar a checagem de atualização (`check_updates: None`), com um
   teste que garante isso (commit `ce9a354f1`).
